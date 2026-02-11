@@ -1,0 +1,10 @@
+# IOC-Test 数据库配置
+# enable: false → SQLite (data.db)
+# enable: true  → MySQL / PostgreSQL
+database:
+  enable: false
+#  host: localhost
+#  port: 3306
+#  user: root
+#  password: root
+#  database: minecraft
